@@ -19,9 +19,8 @@ I'm a first-year Software Engineering student focused on fullstack development. 
 
 <ul>
   <li>Studying Software Engineering (1st year)</li>
-  <li>Learning JavaScript and Next.js in depth</li>
+  <li>Learning php and laravel in depth</li>
   <li>Building Iron app, a workout tracking web application</li>
-  <li>Updating weekly my personal portfolio</li>
 </ul>
 
 <br>
